@@ -1,0 +1,49 @@
+# Intervenants:
+* Finaliser la séparation entre projets en cours et archives
+* Depuis la vue du projet, ajouter un bouton pour pouvoir accéder à la fiche de l'intervenant
+
+# Création automatique d'événements:
+* Lors de l'ajout d'un intervenant
+* Lors de la modification d'un intervenant
+* Lors de la suppression d'un intervenant
+* Lors de la création d'un projet
+* Lors de l'archivage d'un projet
+* Lors du désarchivage d'un projet
+
+# ToDo (En réflexion, le système d'événements n'est-il pas suffisant ?)
+* Créer une tâche (nom + échéance)
+* Supprimer la tâche
+* Indiquer la tâche comme terminée + ajout de la date à laquelle elle a été terminée
+
+# Multiuser:
+* Ajouter bundle user
+* Créer un profil administrateur + menu réservé
+* Ajouter un système de partage de projet/contact
+* Limiter l'accès aux pages seulement aux utilisateurs connectés
+* Création des contenus avec l'user courant comme propriétaire
+* Filtrage des contenus selon le user courant
+
+# Tags:
+* Ajouter les tags sur les contacts
+
+# Dashboard:
+* Calendrier reprenant:
+ * tâches
+ * projets
+ * événements
+* Listes des prochaines tâches à échéances (10)
+* Derniers événements ajoutés (5-10)
+* Derniers projets créés (5-10)
+
+# Administration:
+* Accès complet à tous les contenus de tous les utilisateurs
+* Partage possible de tout vers tous
+* Gestion des tags
+* Gestion de la suppression des archives ( réflexion:un utilisateur peut-il supprimer un projet ou seulement l'archiver ?)
+* Gestion des types d'événements
+* Gestion des fonctions (Jobs)
+
+# Notifications par email:
+* Lors de l'ajout d'événements créé par un collègue sur un projet commun
+* Lors du partage d'un projet/contact
+* Selon l'échéance d'un projet/tâche
