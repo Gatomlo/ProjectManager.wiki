@@ -9,6 +9,9 @@
 * Lors de la création d'un projet
 * Lors de l'archivage d'un projet
 * Lors du désarchivage d'un projet
+# Documents:
+* Ajout de documents dans un projet
+* Ajout de documents dans un évènement 
 
 # ToDo (En réflexion, le système d'événements n'est-il pas suffisant ?)
 * Créer une tâche (nom + échéance)
