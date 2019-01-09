@@ -17,6 +17,7 @@
 * Créer une tâche (nom + échéance)
 * Supprimer la tâche
 * Indiquer la tâche comme terminée + ajout de la date à laquelle elle a été terminée
+* Planificateur -> Ajoute la possibilité de glisser-déposer une tâche dans un agenda pour planifier le jour à la tâche sera effectuée.
 
 # Multiuser:
 * Ajouter bundle user
