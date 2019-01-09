@@ -50,3 +50,7 @@
 * Lors de l'ajout d'événements créé par un collègue sur un projet commun
 * Lors du partage d'un projet/contact
 * Selon l'échéance d'un projet/tâche
+
+# Gestion de contraintes de suppression:
+* Lors de la suppression d'un projet enfant, gérer la suppression du lien parent-enfant
+* Lors de la suppression d'un projet parent, supprimer les liens et demander si les projets enfants doivent être supprimé. Permettre d'en sélectionner une partie seulement. 
