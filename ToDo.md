@@ -28,7 +28,7 @@
 * Filtrage des contenus selon le user courant
 
 # Tags:
-* Ajouter les tags sur les contacts
+* ~~Ajouter les tags sur les contacts~~(24/01/19)
 
 # Dashboard:
 * Calendrier reprenant:
