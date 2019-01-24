@@ -1,6 +1,6 @@
 # Intervenants:
 * Finaliser la séparation entre projets en cours et archives
-* ~~Depuis la vue du projet, ajouter un bouton pour pouvoir accéder à la fiche de l'intervenant~~
+* ~~Depuis la vue du projet, ajouter un bouton pour pouvoir accéder à la fiche de l'intervenant~~(24/01/19)
 
 # Création automatique d'événements:
 * Lors de l'ajout d'un intervenant
