@@ -13,11 +13,13 @@
 * Ajout de documents dans un projet
 * Ajout de documents dans un évènement 
 
-# ToDo (En réflexion, le système d'événements n'est-il pas suffisant ?)
-* Créer une tâche (nom + échéance)
-* Supprimer la tâche
-* Indiquer la tâche comme terminée + ajout de la date à laquelle elle a été terminée
-* Planificateur -> Ajoute la possibilité de glisser-déposer une tâche dans un agenda pour planifier le jour à la tâche sera effectuée.
+# ToDo
+* ~~Créer une tâche (nom + échéance)~~
+* ~~Supprimer la tâche~~
+* ~~Indiquer la tâche comme terminée~~
+* ~~Editer une tâche~~
+* Redirection vers le projet ou ver les tâche en fonction du point de départ de la création
+* Planificateur -> Ajoute la possibilité de glisser-déposer une tâche dans un agenda pour planifier le jour où la tâche sera effectuée.
 
 # Multiuser:
 * Ajouter bundle user
