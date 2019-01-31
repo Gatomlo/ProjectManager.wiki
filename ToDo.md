@@ -57,6 +57,11 @@
 * Lors du partage d'un projet/contact
 * Selon l'échéance d'un projet/tâche
 
+# Impression de rapports:
+* Sortir sous forme de pdf la liste des événements liés à un projet/une période /une personne.
+* Possibilité de cumuler les filtres.
+* Possibilité de choisir le niveau d'informations dans le rapport (uniquement les titres, uniquement le détails, avec les tags, ...)
+
 # Gestion de contraintes de suppression:
 * Lors de la suppression d'un projet enfant, gérer la suppression du lien parent-enfant
 * Lors de la suppression d'un projet parent, supprimer les liens et demander si les projets enfants doivent être supprimé. Permettre d'en sélectionner une partie seulement. 
