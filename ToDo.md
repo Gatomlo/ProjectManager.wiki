@@ -36,10 +36,10 @@
 * ~~Ajouter les tags sur les contacts~~(24/01/19)
 
 # Dashboard:
-* Calendrier reprenant:
+* ~~Calendrier reprenant:~~
  * ~~tâches~~
  * ~~projets~~
-* Derniers projets créés (5-10)
+* ~~Derniers projets créés (5-10)~~
 
 # Administration:
 * Accès complet à tous les contenus de tous les utilisateurs
