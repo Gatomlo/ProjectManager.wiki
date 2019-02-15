@@ -21,7 +21,7 @@
 * ~~Indication d'échéance : icône + couleur orange pour indiquer que la tâche est pour le jour même.~~
 * ~~Indication d'échéance : icône + couleur rouge pour indiquer que la tâche est passée mais non terminée.~~
 * Trier les tâches en commençant la liste par les closed: false.
-* Redirection vers le projet ou ver les tâche en fonction du point de départ de la création
+* Redirection vers le projet ou vers les tâches en fonction du point de départ de la création
 * ~~Planificateur -> Ajoute la possibilité de glisser-déposer une tâche dans un agenda pour planifier le jour où la tâche sera effectuée.~~
 
 # Multiuser:
