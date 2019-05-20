@@ -53,6 +53,7 @@
 * Lors de l'ajout d'événements créé par un collègue sur un projet commun
 * Lors du partage d'un projet/contact
 * Selon l'échéance d'un projet/tâche
+* Relance sur projet ou personne n'ayant plus eu d'évènement depuis ...
 
 # Impression de rapports:
 * Sortir sous forme de pdf la liste des événements liés à un projet/une période /une personne.
