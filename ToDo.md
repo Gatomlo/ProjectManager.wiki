@@ -56,8 +56,8 @@
 * Relance sur projet ou personne n'ayant plus eu d'évènement depuis ...
 
 # Impression de rapports:
-* Sortir sous forme de pdf la liste des événements liés à un projet/une période /une personne.
-* Possibilité de cumuler les filtres.
+* ~~Sortir sous forme de pdf la liste des événements liés à un projet/une période /une personne.~~
+* ~~Possibilité de cumuler les filtres.~~
 * Possibilité de choisir le niveau d'informations dans le rapport (uniquement les titres, uniquement le détails, avec les tags, ...)
 
 # Gestion de contraintes de suppression:
