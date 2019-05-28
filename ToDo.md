@@ -77,3 +77,4 @@
 # Bugs:
 * Retirer les tâches terminées du planificateur.
 * Les tâches terminées et ouvertes sont mélangées dans "toutes les tâches"
+* Décalage de colonnes dans liste des "people".
