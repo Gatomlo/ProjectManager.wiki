@@ -64,3 +64,9 @@
 # Gestion de contraintes de suppression:
 * Lors de la suppression d'un projet enfant, gérer la suppression du lien parent-enfant
 * Lors de la suppression d'un projet parent, supprimer les liens et demander si les projets enfants doivent être supprimé. Permettre d'en sélectionner une partie seulement. 
+
+# Amélioration d'interface:
+* utiliser jsTree (https://www.jstree.com/demo/) pour gérer l'affichage de l'arborescence d'un projet
+
+# Traduction:
+* implémenter les fichiers de traduction
