@@ -25,12 +25,13 @@
 * ~~Planificateur -> Ajoute la possibilité de glisser-déposer une tâche dans un agenda pour planifier le jour où la tâche sera effectuée.~~
 
 # Multiuser:
-* Ajouter bundle user
+* ~~Ajouter bundle user~~
 * Créer un profil administrateur + menu réservé
 * Ajouter un système de partage de projet/contact
-* Limiter l'accès aux pages seulement aux utilisateurs connectés
-* Création des contenus avec l'user courant comme propriétaire
-* Filtrage des contenus selon le user courant
+* ~~Limiter l'accès aux pages seulement aux utilisateurs connectés~~
+* ~~Création des contenus avec l'user courant comme propriétaire~~
+* ~~Filtrage des contenus selon le user courant~~
+* Empêcher la lecture et l'édition des entités si on n'est pas propriétaire ou admin
 
 # Tags:
 * ~~Ajouter les tags sur les contacts~~(24/01/19)
@@ -42,7 +43,7 @@
 * ~~Derniers projets créés (5-10)~~
 
 # Administration:
-* Accès complet à tous les contenus de tous les utilisateurs
+* ~~Accès complet à tous les contenus de tous les utilisateurs~~
 * Partage possible de tout vers tous
 * Gestion des tags
 * Gestion de la suppression des archives ( réflexion:un utilisateur peut-il supprimer un projet ou seulement l'archiver ?)
