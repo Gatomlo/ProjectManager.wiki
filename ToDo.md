@@ -66,13 +66,14 @@
 * Lors de la suppression d'un projet parent, supprimer les liens et demander si les projets enfants doivent être supprimé. Permettre d'en sélectionner une partie seulement. 
 
 # Amélioration d'interface:
-* Utiliser jsTree (https://www.jstree.com/demo/) pour gérer l'affichage de l'arborescence d'un projet
-* Ajouter tooltips sur les icônes (tasks)
-* Rendre le nom des projets/events cliquable vers la vue
-* Modifier les couleurs dans le planificateur (+ ajouter légende ou tooltip)
+* Utiliser jsTree (https://www.jstree.com/demo/) pour gérer l'affichage de l'arborescence d'un projet.
+* Ajouter tooltips sur les icônes (tasks).
+* Rendre le nom des projets/events cliquable vers la vue.
+* Modifier les couleurs dans le planificateur (+ ajouter légende ou tooltip).
 
 # Traduction:
-* Implémenter les fichiers de traduction
+* Implémenter les fichiers de traduction.
 
 # Bugs:
-* Retirer les tâches terminées du planificateur
+* Retirer les tâches terminées du planificateur.
+* Les tâches terminées et ouvertes sont mélangées dans "toutes les tâches"
