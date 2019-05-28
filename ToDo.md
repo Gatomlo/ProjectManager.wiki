@@ -67,6 +67,12 @@
 
 # Amélioration d'interface:
 * Utiliser jsTree (https://www.jstree.com/demo/) pour gérer l'affichage de l'arborescence d'un projet
+* Ajouter tooltips sur les icônes (tasks)
+* Rendre le nom des projets/events cliquable vers la vue
+* Modifier les couleurs dans le planificateur (+ ajouter légende ou tooltip)
 
 # Traduction:
 * Implémenter les fichiers de traduction
+
+# Bugs:
+* Retirer les tâches terminées du planificateur
