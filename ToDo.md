@@ -66,7 +66,7 @@
 * Lors de la suppression d'un projet parent, supprimer les liens et demander si les projets enfants doivent être supprimé. Permettre d'en sélectionner une partie seulement. 
 
 # Amélioration d'interface:
-* utiliser jsTree (https://www.jstree.com/demo/) pour gérer l'affichage de l'arborescence d'un projet
+* Utiliser jsTree (https://www.jstree.com/demo/) pour gérer l'affichage de l'arborescence d'un projet
 
 # Traduction:
-* implémenter les fichiers de traduction
+* Implémenter les fichiers de traduction
