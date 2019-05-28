@@ -26,7 +26,7 @@
 
 # Multiuser:
 * ~~Ajouter bundle user~~
-* Créer un profil administrateur + menu réservé
+*  ~~Créer un profil administrateur + menu réservé~~
 * Ajouter un système de partage de projet/contact
 * ~~Limiter l'accès aux pages seulement aux utilisateurs connectés~~
 * ~~Création des contenus avec l'user courant comme propriétaire~~
