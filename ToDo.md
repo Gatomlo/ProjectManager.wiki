@@ -31,7 +31,7 @@
 * ~~Limiter l'accès aux pages seulement aux utilisateurs connectés~~
 * ~~Création des contenus avec l'user courant comme propriétaire~~
 * ~~Filtrage des contenus selon le user courant~~
-* Empêcher la lecture et l'édition des entités si on n'est pas propriétaire ou admin
+* ~~Empêcher la lecture et l'édition des entités si on n'est pas propriétaire ou admin~~
 
 # Tags:
 * ~~Ajouter les tags sur les contacts~~(24/01/19)
