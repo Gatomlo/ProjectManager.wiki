@@ -45,10 +45,10 @@
 # Administration:
 * ~~Accès complet à tous les contenus de tous les utilisateurs~~
 * Partage possible de tout vers tous
-* Gestion des tags
+* ~~Gestion des tags~~
 * Gestion de la suppression des archives ( réflexion:un utilisateur peut-il supprimer un projet ou seulement l'archiver ?)
-* Gestion des types d'événements
-* Gestion des fonctions (Jobs)
+* ~~Gestion des types d'événements~~
+* ~~Gestion des fonctions (Jobs)~~
 
 # Notifications par email:
 * Lors de l'ajout d'événements créé par un collègue sur un projet commun
@@ -68,7 +68,7 @@
 # Amélioration d'interface:
 * Utiliser jsTree (https://www.jstree.com/demo/) pour gérer l'affichage de l'arborescence d'un projet.
 * Ajouter tooltips sur les icônes (tasks).
-* Rendre le nom des projets/events cliquable vers la vue.
+* ~~Rendre le nom des projets/events cliquable vers la vue~~.
 * Modifier les couleurs dans le planificateur (+ ajouter légende ou tooltip).
 
 # Traduction:
@@ -76,5 +76,5 @@
 
 # Bugs:
 * ~~Retirer les tâches terminées du planificateur~~.
-* Les tâches terminées et ouvertes sont mélangées dans "toutes les tâches"
+* ~~Les tâches terminées et ouvertes sont mélangées dans "toutes les tâches"~~
 * ~~Décalage de colonnes dans liste des "people"~~.
