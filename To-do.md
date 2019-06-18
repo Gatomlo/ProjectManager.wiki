@@ -78,5 +78,5 @@
 * ~~Retirer les tâches terminées du planificateur~~.
 * ~~Les tâches terminées et ouvertes sont mélangées dans "toutes les tâches"~~
 * ~~Décalage de colonnes dans liste des "people"~~.
-* Gérer la récursivité de la propriété du projet sur les événements.
-* Gérer la récursivité de la propriété du projet sur les tâches.
+* ~~Gérer la récursivité de la propriété du projet sur les événements.~~
+* Gérer la récursivité de la propriété du projet sur les tâches.(Faut-il vraiment partager les tâches ) ?
