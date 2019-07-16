@@ -80,3 +80,4 @@
 * ~~Décalage de colonnes dans liste des "people"~~.
 * ~~Gérer la récursivité de la propriété du projet sur les événements.~~
 * Gérer la récursivité de la propriété du projet sur les tâches.(Faut-il vraiment partager les tâches ) ?
+* Ajouter un type d'événement (information système) qui n'est pas gérable depuis l'administration et qui est attribué par exemple à un évènement tel que "création du projet". 
