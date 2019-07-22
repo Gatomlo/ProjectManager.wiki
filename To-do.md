@@ -70,6 +70,7 @@
 * Ajouter tooltips sur les icônes (tasks).
 * ~~Rendre le nom des projets/events cliquable vers la vue~~.
 * Modifier les couleurs dans le planificateur (+ ajouter légende ou tooltip).
+* Ajouter des flèches pour passer à lévénement suivant ou précédent (basé sur la date).
 
 # Traduction:
 * Implémenter les fichiers de traduction.
@@ -81,3 +82,4 @@
 * ~~Gérer la récursivité de la propriété du projet sur les événements.~~
 * Gérer la récursivité de la propriété du projet sur les tâches.(Faut-il vraiment partager les tâches ) ?
 * Ajouter un type d'événement (information système) qui n'est pas gérable depuis l'administration et qui est attribué par exemple à un évènement tel que "création du projet". 
+* Rapport vide à cause du filtre sur les tags, même quand la liste de tags est vide. 
